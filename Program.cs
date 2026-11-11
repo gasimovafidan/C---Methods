@@ -152,27 +152,27 @@ namespace MethodsC_
         //    }
         //}
 
-        static bool IsValidPassword(string password)
-        {
-            bool hasDigit= false;
-            for(int i=0; i<password.Length; i++)
-            {
-                if (password[i]>='0' && password[i] <= '9')
-                {
-                    hasDigit = true;
-                    break;
-                }
+        //static bool IsValidPassword(string password)
+        //{
+        //    bool hasDigit= false;
+        //    for(int i=0; i<password.Length; i++)
+        //    {
+        //        if (password[i]>='0' && password[i] <= '9')
+        //        {
+        //            hasDigit = true;
+        //            break;
+        //        }
          
-            }
-            if (password.Length >= 8 && hasDigit)
-            {
-                return true;
-            }
-            else
-            {
-                return false;
-            }
-        }
+        //    }
+        //    if (password.Length >= 8 && hasDigit)
+        //    {
+        //        return true;
+        //    }
+        //    else
+        //    {
+        //        return false;
+        //    }
+        //}
         #endregion
 
         #region Besinci
