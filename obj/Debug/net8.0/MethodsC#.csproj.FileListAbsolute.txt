@@ -1,0 +1,14 @@
+C:\Users\ASUS\Desktop\MethodsC#\obj\Debug\net8.0\MethodsC#.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\ASUS\Desktop\MethodsC#\obj\Debug\net8.0\MethodsC#.AssemblyInfoInputs.cache
+C:\Users\ASUS\Desktop\MethodsC#\obj\Debug\net8.0\MethodsC#.AssemblyInfo.cs
+C:\Users\ASUS\Desktop\MethodsC#\obj\Debug\net8.0\MethodsC#.csproj.CoreCompileInputs.cache
+C:\Users\ASUS\Desktop\MethodsC#\bin\Debug\net8.0\MethodsC#.exe
+C:\Users\ASUS\Desktop\MethodsC#\bin\Debug\net8.0\MethodsC#.deps.json
+C:\Users\ASUS\Desktop\MethodsC#\bin\Debug\net8.0\MethodsC#.runtimeconfig.json
+C:\Users\ASUS\Desktop\MethodsC#\bin\Debug\net8.0\MethodsC#.dll
+C:\Users\ASUS\Desktop\MethodsC#\bin\Debug\net8.0\MethodsC#.pdb
+C:\Users\ASUS\Desktop\MethodsC#\obj\Debug\net8.0\MethodsC#.dll
+C:\Users\ASUS\Desktop\MethodsC#\obj\Debug\net8.0\refint\MethodsC#.dll
+C:\Users\ASUS\Desktop\MethodsC#\obj\Debug\net8.0\MethodsC#.pdb
+C:\Users\ASUS\Desktop\MethodsC#\obj\Debug\net8.0\MethodsC#.genruntimeconfig.cache
+C:\Users\ASUS\Desktop\MethodsC#\obj\Debug\net8.0\ref\MethodsC#.dll
