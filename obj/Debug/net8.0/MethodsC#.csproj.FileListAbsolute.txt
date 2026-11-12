@@ -12,3 +12,4 @@ C:\Users\ASUS\Desktop\MethodsC#\obj\Debug\net8.0\refint\MethodsC#.dll
 C:\Users\ASUS\Desktop\MethodsC#\obj\Debug\net8.0\MethodsC#.pdb
 C:\Users\ASUS\Desktop\MethodsC#\obj\Debug\net8.0\MethodsC#.genruntimeconfig.cache
 C:\Users\ASUS\Desktop\MethodsC#\obj\Debug\net8.0\ref\MethodsC#.dll
+C:\Users\ASUS\Desktop\MethodsC#\obj\Debug\net8.0\MethodsC#.sourcelink.json

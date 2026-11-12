@@ -79,8 +79,67 @@ namespace MethodsC_
             //Console.WriteLine($"Bilet sayi:{ages.Length}");
             //Console.WriteLine($"Yekun mebleg:{result}");
             #endregion
+
+            #region 6.Metod ən azı bir elementi olan int[] massivini qəbul etsin. Elementlərin cəmini onların sayına bölərək ədədi ortanı hesablasın.Məsələn, [2, 3] üçün nəticə 2.5 olsun.
+            //Console.Write("Massivin olcusunu daxil edin:");
+            //int n= Convert.ToInt32(Console.ReadLine());
+            //int[] numbers= new int[n];
+            //for(int i=0; i<numbers.Length; i++)
+            //{
+            //    Console.Write($"{i+1}-ci elementi daxil edin:");
+            //    numbers[i] = Convert.ToInt32(Console.ReadLine());
+            //}
+            //void
+            //PrintAverage(numbers);
+
+            //return
+            //double result= CalculateAverage(numbers);
+            //Console.WriteLine(result);
+            #endregion
+
+            #region 7.Metod int[] massivi qəbul etsin. Nəticədə hər mənfi ədədin yerində 0 olsun. Məsələn, [-3,5, -1, 2] üçün nəticə[0, 5, 0, 2] olsun.
+            //Console.Write("Massivin olcusunu daxil edin:");
+            //int n= Convert.ToInt32(Console.ReadLine());
+            //int[] numbers= new int[n];
+            //for(int i=0; i<numbers.Length; i++)
+            //{
+            //    Console.Write($"{i + 1}-ci elementi daxil edin:");
+            //    numbers[i]= Convert.ToInt32(Console.ReadLine());
+            //}
+
+            //void
+            //PrintWithNegativesReplaced(numbers);
+
+            //return
+            //int[] result= ReplaceNegativesWithZero(numbers);
+            //foreach(int i in result)
+            //{
+            //    Console.Write(i+", ");
+            //}
+            #endregion
+
+            #region 8.Metod ən azı iki günün temperaturunu saxlayan int[] massivi qəbul etsin. İkinci gündən başlayaraq hər günün temperaturundan əvvəlki günün temperaturunu çıxsın. Məsələn, [18, 21, 19, 19] üçün nəticə[3, -2, 0] olsun.
+            //Console.WriteLine("Massivin olcusunu daxil edin:");
+            //int n= Convert.ToInt32(Console.ReadLine());
+            //int[] temperatures= new int[n];
+            //for(int i=0; i<temperatures.Length; i++)
+            //{
+            //        Console.Write($"{i + 1}-ci elementi daxil edin:");
+            //        temperatures[i]= Convert.ToInt32(Console.ReadLine());
+            //}
+
+            //void
+            //PrintTemperatureChanges(temperatures);
+
+            //return
+            //int[] result= GetTemperatureChanges(temperatures);
+            //foreach(int i in result)
+            //{
+            //    Console.Write(i+", ");
+            //}
+            #endregion
         }
-        #region Birinci
+        #region 1
         //static void PrintBookLabel(string title, string author)
         //{
         //    Console.WriteLine(title);
@@ -93,7 +152,7 @@ namespace MethodsC_
         //}
         #endregion
 
-        #region Ikinci
+        #region 2
         //static void PrintOrderTotal(decimal p, int c)
         //{
         //    Console.WriteLine(p * c);
@@ -105,7 +164,7 @@ namespace MethodsC_
         //}
         #endregion
 
-        #region Ucuncu
+        #region 3
         //static void PrintSavingsPlan(int days, double dailyAmount)
         //{
         //    double total = 0;
@@ -130,7 +189,7 @@ namespace MethodsC_
 
         #endregion
 
-        #region Dorduncu
+        #region 4
         //static void PrintPasswordResult(string password)
         //{
         //    bool hasDigit= false;
@@ -162,7 +221,7 @@ namespace MethodsC_
         //            hasDigit = true;
         //            break;
         //        }
-         
+
         //    }
         //    if (password.Length >= 8 && hasDigit)
         //    {
@@ -175,7 +234,7 @@ namespace MethodsC_
         //}
         #endregion
 
-        #region Besinci
+        #region 5
         //static void PrintReceipt(int[] ages)
         //{
         //    int ticketCount = ages.Length;
@@ -223,6 +282,79 @@ namespace MethodsC_
         //        total += GetTicketPrice(ages[i]);
         //    }
         //    return total;
+        //}
+        #endregion
+
+        #region 6
+        //static void PrintAverage(int[] arr)
+        //{
+        //    double sum = 0;
+        //    double eo;
+        //    for(int i=0; i<arr.Length; i++)
+        //    {
+        //        sum += arr[i];
+        //    }
+        //    eo=sum/arr.Length;
+        //    Console.WriteLine(eo);
+        //}
+
+        //static double CalculateAverage(int[] arr)
+        //{
+        //    double sum = 0;
+        //    for(int i=0; i<arr.Length; i++)
+        //    {
+        //        sum += arr[i];
+        //    }
+        //    return sum / arr.Length;
+        //}
+        #endregion
+
+        #region 7
+        //static void PrintWithNegativesReplaced(int[] arr)
+        //{
+        //    for(int i=0; i<arr.Length; i++)
+        //    {
+        //        if(arr[i] < 0)
+        //        {
+        //            arr[i] = 0;
+        //        }
+        //        Console.Write(arr[i]+", ");
+        //    }
+
+        //}
+
+        //static int[] ReplaceNegativesWithZero(int[] arr)
+        //{
+        //    for(int i=0; i<arr.Length; i++)
+        //    {
+        //        if (arr[i] < 0)
+        //        {
+        //            arr[i] = 0;
+        //        }
+
+        //    }
+        //    return arr;
+        //}
+        #endregion
+
+        #region 8
+        //static void PrintTemperatureChanges(int[] arr)
+        //{
+        //    for(int i=0; i<arr.Length-1; i++)
+        //    {
+        //        arr[i]= arr[i+1]-arr[i];
+        //        Console.Write(arr[i]+", ");
+        //    }
+        //}
+
+        //static int[] GetTemperatureChanges(int[] arr)
+        //{
+        //    int[] temp= new int[arr.Length-1];
+        //    for (int i=0; i<arr.Length-1; i++)
+        //    {
+        //        temp[i] = arr[i + 1] - arr[i];
+        //    }
+        //    return temp;
         //}
         #endregion
     }
